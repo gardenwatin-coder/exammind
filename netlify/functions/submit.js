@@ -23,7 +23,7 @@ exports.handler = async (event) => {
 
     // 写入飞书表格
     const feishuRes = await fetch(
-      `https://open.feishu.cn/open-apis/bitable/v1/apps/${process.env.FEISHU_BASE_TABLE_ID}/tables/${process.env.FEISHU_BASE_TABLE_ID}/records`,
+      `https://open.feishu.cn/open-apis/bitable/v1/apps/${process.env.FEISHU_APP_TOKEN}/tables/${process.env.FEISHU_TABLE_ID}/records`,
       {
         method: "POST",
         headers: {
